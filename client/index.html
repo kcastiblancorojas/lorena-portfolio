@@ -9,10 +9,18 @@
     <!-- Fonts: script titles, handwriting, typewriter labels, clean body text -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fonts load without blocking the first paint (text shows in a fallback font, then swaps) -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&family=Inter:wght@400;600;800&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&family=Inter:wght@400;600;800&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&family=Inter:wght@400;600;800&display=swap" />
+    </noscript>
+    <!-- Performance: start downloading the hero photo before the JavaScript finishes loading -->
+    <link rel="preload" as="image" href="/hero-900.webp" imagesrcset="/hero-480.webp 480w, /hero-900.webp 900w" imagesizes="(max-width: 900px) 420px, 44vw" fetchpriority="high" />
     <title>Lorena | Portfolio</title>
   </head>
   <body>

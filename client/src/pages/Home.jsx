@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import * as api from '../api.js'
 import { projectImage, folderColors } from '../projectImages.js'
-import profileCutout from '../assets/profile-cutout.webp'
 
 // Shown on the laptop only if the projects can't be loaded from the database
 const sampleProjects = [
@@ -106,10 +105,13 @@ export default function Home() {
                 <div className="folder-tab" />
                 <div className="folder-body" />
               </div>
-              {/* cut-out photo (transparent background) standing in front of the folder */}
+              {/* cut-out photo (transparent background) standing in front of the folder.
+                  It lives in /public and is preloaded in index.html so it starts downloading right away */}
               <img
                 className="hero-photo"
-                src={profileCutout}
+                src="/hero-900.webp"
+                srcSet="/hero-480.webp 480w, /hero-900.webp 900w"
+                sizes="(max-width: 900px) 420px, 44vw"
                 alt="Lorena smiling"
                 width="900"
                 height="870"
