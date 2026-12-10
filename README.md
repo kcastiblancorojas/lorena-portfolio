@@ -1,5 +1,7 @@
 # Lorena — Portfolio (MERN)
 
+**Live site:** https://lorena-portfolio-mocha.vercel.app · **API:** https://lorena-portfolio.onrender.com/api/projects
+
 Full-stack personal portfolio for **Karen Lorena Castiblanco Rojas**, Software Engineering in AI student at Centennial College.
 COMP229 – Web Application Development, Assignments 1–4.
 
