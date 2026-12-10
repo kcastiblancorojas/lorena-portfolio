@@ -48,6 +48,12 @@ export default function About() {
               movie, doing yoga or out for a walk. I'm also into art, and I enjoy
               networking because every new connection teaches me something.
             </p>
+            {/* Added in a separate branch to demonstrate CI/CD (Assignment 4, Part IV) */}
+            <p>
+              Outside of class, I help my dad's truck-parts business in Colombia
+              with its online catalog, Excel tools and Instagram, which is where I
+              learned how much good software can help a small business.
+            </p>
           </div>
 
           <h2 className="section-label">SKILLS /</h2>
