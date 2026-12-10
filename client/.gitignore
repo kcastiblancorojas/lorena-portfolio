@@ -1,0 +1,5 @@
+node_modules
+dist
+# Cypress output (videos/screenshots go in the Word doc, not in git)
+cypress/videos
+cypress/screenshots
